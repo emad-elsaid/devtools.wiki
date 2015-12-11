@@ -197,4 +197,6 @@ export default Ember.Controller.extend({
 
 and that is it, your tool is ready to be committed and pushed to your repository, after pushing don't forget to send me a pull request to me to merge your awesome feature to our central app.
 
+you can see this tool final result from here : http://www.blazeboy.me/devtools/#/numberSystemsCalculator
+
 Happy Coding.
